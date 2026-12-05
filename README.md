@@ -2,10 +2,6 @@
 
 ---
 
-> **Backup/clone of [MarshMeadow/Game-Modding-Resources-Retro-Gaming-Resources](https://github.com/MarshMeadow/Game-Modding-Resources-Retro-Gaming-Resources)** — mirrored copy for archival; development happens on the original repo.
-
----
-
 # Game-Modding-Resources + Retro-Gaming-Resources
 
 Steam Workshop, Nexus Mods, mod managers, game engines, plus emulators, ROM managers/frontends, shaders, BIOS info, and preservation projects.
